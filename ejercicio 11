@@ -1,0 +1,15 @@
+public class Cuadrados {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Ingresa un número: ");
+        int n = sc.nextInt();
+
+        int i = 1;
+
+        do {
+            System.out.println(i + " al cuadrado = " + (i * i));
+            i++;
+        } while (i <= n);
+    }
+}

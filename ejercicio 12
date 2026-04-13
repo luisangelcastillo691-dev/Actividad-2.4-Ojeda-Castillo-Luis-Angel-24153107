@@ -1,0 +1,21 @@
+public class Secuencia {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Número inicial: ");
+        int inicio = sc.nextInt();
+
+        System.out.print("Diferencia: ");
+        int dif = sc.nextInt();
+
+        System.out.print("Número máximo: ");
+        int max = sc.nextInt();
+
+        int actual = inicio;
+
+        do {
+            System.out.println(actual);
+            actual += dif;
+        } while (actual <= max);
+    }
+}

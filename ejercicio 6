@@ -1,0 +1,22 @@
+public class Juego {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        int numero = (int)(Math.random() * 100) + 1;
+        int intento;
+
+        do {
+            System.out.print("Adivina el número (1-100): ");
+            intento = sc.nextInt();
+
+            if (intento < numero) {
+                System.out.println("Está muy bajo");
+            } else if (intento > numero) {
+                System.out.println("Está muy alto");
+            }
+
+        } while (intento != numero);
+
+        System.out.println("¡Le atinaste!");
+    }
+}

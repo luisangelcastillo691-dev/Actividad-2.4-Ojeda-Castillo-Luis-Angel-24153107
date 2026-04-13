@@ -1,0 +1,28 @@
+public class Media {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        int num;
+        int suma = 0;
+        int contador = 0;
+
+        System.out.println("Ingresa números positivos (negativo para salir):");
+
+        while (true) {
+            num = sc.nextInt();
+
+            if (num < 0) {
+                break;
+            }
+
+            suma += num;
+            contador++;
+        }
+
+        if (contador > 0) {
+            System.out.println("La media es: " + (suma / (double)contador));
+        } else {
+            System.out.println("No ingresaste números válidos");
+        }
+    }
+}
